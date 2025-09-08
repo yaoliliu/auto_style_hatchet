@@ -1,0 +1,11 @@
+decord
+diffusers
+transformers
+protobuf
+torch
+torchvision
+torchaudio
+sentencepiece
+accelerate
+pillow
+aioboto3

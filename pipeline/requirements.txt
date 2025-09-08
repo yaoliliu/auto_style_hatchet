@@ -1,0 +1,31 @@
+# 视频风格化处理管线依赖包
+
+# 核心依赖
+torch>=2.0.0
+torchvision>=0.15.0
+transformers>=4.30.0
+diffusers>=0.21.0
+accelerate>=0.20.0
+
+# 视频处理
+opencv-python>=4.8.0
+decord>=0.6.0
+ffmpeg-python>=0.2.0
+
+# 图像处理
+Pillow>=9.5.0
+numpy>=1.24.0
+
+# VL模型相关
+qwen-vl-utils>=0.0.8
+
+# Web界面 (可选)
+gradio>=4.0.0
+
+# 工具库
+tqdm>=4.65.0
+pathlib2>=2.3.7
+
+# 开发工具 (可选)
+jupyter>=1.0.0
+matplotlib>=3.7.0
